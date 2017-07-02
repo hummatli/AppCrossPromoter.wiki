@@ -7,7 +7,7 @@ dependencies {
 ```
 
 **2)** Declare your global variable on the MainActivity  
-* Java:
+> Java:
 ```java
 MAHAdsController mahAdsController;
 ```
