@@ -69,23 +69,19 @@ public void onBackPressed() {
 **Note:** To implement `MAHAdsDlgExit` Dialog's `onYes()`, `onNo()`, `onExitWithoutExitDlg()` , `onEventHappened(String eventStr)` your main activity has to implement `MAHAdsExitListener`. Otherwise it will through `ClassCastExeption`. `"Your activity must implement MAHAdsExitListener"` 
 > Kotlin:
 ```kotlin
-public class MainActivity extends AppCompatActivity implements MAHAdsExitListener{
-    @Override
-    public void onYes() {}
+class MainActivity : AppCompatActivity(), MAHAdsDlgExit.MAHAdsDlgExitListener {
+    fun onYes() {}
 
-    @Override
-    public void onNo() {}
-    
-    @Override
-    public void onExitWithoutExitDlg() {}
+    fun onNo() {}
 
-    @Override
-    public void onEventHappened(String eventStr) {}
+    fun onExitWithoutExitDlg() {}
+
+    fun onEventHappened(eventStr: String) {}
 }
 ```
 > Java:
 ```java
-public class MainActivity extends AppCompatActivity implements MAHAdsExitListener{
+public class MainActivity extends AppCompatActivity implements MAHAdsDlgExit.MAHAdsDlgExitListener{
     @Override
     public void onYes() {}
 
