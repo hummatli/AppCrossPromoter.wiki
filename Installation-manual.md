@@ -25,7 +25,7 @@ protected void onCreate(Bundle savedInstanceState) {
 ```
 
 **4)** Call `onSaveInstanceState(outState)` to prevent request service again on recreating of activity 
-* Java: 
+* Java---
 ```java
 @Override
 protected void onSaveInstanceState(Bundle outState) {
