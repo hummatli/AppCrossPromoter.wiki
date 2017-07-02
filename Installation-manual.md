@@ -1,8 +1,8 @@
-**1)** To import library(to downlaod) to you project add following lines to project's `build.gradle` file. The last stable version is `2.1.6`
+**1)** To import library(to downlaod) to you project add following lines to project's `build.gradle` file. The last stable version is `2.2.0`
 
 ```gradle
 dependencies {
-    compile 'com.mobapphome.library:mah-ads:2.1.6'
+    compile 'com.mobapphome.library:mah-ads:2.2.0'
 }
 ```
 
