@@ -9,7 +9,7 @@ dependencies {
 **2)** Declare your global variable on the MainActivity  
 > Kotlin:
 ```kotlin
-MAHAdsController mahAdsController;
+var mahAdsController: MAHAdsController? = null
 ```
 > Java:
 ```java
@@ -18,12 +18,11 @@ MAHAdsController mahAdsController;
 **3)** Create instance and call init() in  `onCreate()` of MainActivity. Check url to point your services root path.  `init()` method has different variations with different arguments.  
 > Kotlin: 
 ```kotlin
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-    super.onCreate(savedInstanceState);
-    mahAdsController = MAHAdsController.getInstance();
-    mahAdsController.init(this, savedInstanceState, "https://project-943403214286171762.firebaseapp.com/mah_ads_dir/",
-        "github_apps_prg_version.json", "github_apps_prg_list.json")
+override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+    mahAdsController = MAHAdsController.instance
+    mahAdsController!!.init(this, savedInstanceState, "https://project-943403214286171762.firebaseapp.com/mah_ads_dir/",
+                "github_apps_prg_version.json", "github_apps_prg_list.json")
 }
 ```
 > Java: 
