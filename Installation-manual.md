@@ -38,6 +38,14 @@ protected void onCreate(Bundle savedInstanceState) {
 ```
 
 **4)** Call `onSaveInstanceState(outState)` to prevent request service again on recreating of activity 
+> Kotlin: 
+```kotlin
+@Override
+protected void onSaveInstanceState(Bundle outState) {
+    super.onSaveInstanceState(outState);
+    mahAdsController.onSaveInstanceState(outState);
+}
+```
 > Java: 
 ```java
 @Override
@@ -48,6 +56,12 @@ protected void onSaveInstanceState(Bundle outState) {
 ```
 
 **5)** Call `callExitDialog()` when your app quits. It opens `MAHAdsDlgExit` dilog. `callExitDialog()` method has three variation with different arguments.  By the help oh this arguments you can customize `Info button` on the upper right corner of dilog.
+> Kotlin:
+```kotlin
+public void onBackPressed() {
+    mahAdsController.callExitDialog(activity);
+}
+```
 > Java:
 ```java
 public void onBackPressed() {
@@ -55,6 +69,22 @@ public void onBackPressed() {
 }
 ```
 **Note:** To implement `MAHAdsDlgExit` Dialog's `onYes()`, `onNo()`, `onExitWithoutExitDlg()` , `onEventHappened(String eventStr)` your main activity has to implement `MAHAdsExitListener`. Otherwise it will through `ClassCastExeption`. `"Your activity must implement MAHAdsExitListener"` 
+> Kotlin:
+```kotlin
+public class MainActivity extends AppCompatActivity implements MAHAdsExitListener{
+    @Override
+    public void onYes() {}
+
+    @Override
+    public void onNo() {}
+    
+    @Override
+    public void onExitWithoutExitDlg() {}
+
+    @Override
+    public void onEventHappened(String eventStr) {}
+}
+```
 > Java:
 ```java
 public class MainActivity extends AppCompatActivity implements MAHAdsExitListener{
@@ -73,6 +103,10 @@ public class MainActivity extends AppCompatActivity implements MAHAdsExitListene
 ```
 
 **6)** To open `MAHAdsDlgPrograms` call `callProgramsDialog()`. In library sample it has added to menu. `callProgramsDialog()` method has three variation with different arguments.  By the help oh this arguments you can customize `Info button` on the upper right corner of dilog. 
+> Kotlin:
+```kotlin
+    mahAdsController.callProgramsDialog(activity);
+```
 > Java:
 ```java
     mahAdsController.callProgramsDialog(activity);
