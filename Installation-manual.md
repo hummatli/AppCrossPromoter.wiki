@@ -99,7 +99,7 @@ public class MainActivity extends AppCompatActivity implements MAHAdsDlgExit.MAH
 **6)** To open `MAHAdsDlgPrograms` call `callProgramsDialog()`. In library sample it has added to menu. `callProgramsDialog()` method has three variation with different arguments.  By the help oh this arguments you can customize `Info button` on the upper right corner of dilog. 
 > Kotlin:
 ```kotlin
-    mahAdsController.callProgramsDialog(activity);
+    mahAdsController.callProgramsDialog(activity)
 ```
 > Java:
 ```java
