@@ -13,7 +13,7 @@ var mahAdsController: MAHAdsController? = null
 ```
 > Java:
 ```java
-MAHAdsController mahAdsController;
+MAHAdsController mahAdsController = null;
 ```
 **3)** Create instance and call init() in  `onCreate()` of MainActivity. Check url to point your services root path.  `init()` method has different variations with different arguments.  
 > Kotlin: 
