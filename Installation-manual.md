@@ -56,8 +56,8 @@ protected void onSaveInstanceState(Bundle outState) {
 **5)** Call `callExitDialog()` when your app quits. It opens `MAHAdsDlgExit` dilog. `callExitDialog()` method has three variation with different arguments.  By the help oh this arguments you can customize `Info button` on the upper right corner of dilog.
 > Kotlin:
 ```kotlin
-public void onBackPressed() {
-    mahAdsController.callExitDialog(activity);
+override fun onBackPressed() {
+    mahAdsController!!.callExitDialog(this)
 }
 ```
 > Java:
