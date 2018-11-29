@@ -26,7 +26,7 @@ var acpController: ACPController? = null
 ```java
 ACPController acpController = null;
 ```
-**3)** Create an instance and call init() in the method of `onCreate()` of the MainActivity. Change the url to the root path of your services. The method of init()` has different variations with different arguments.  
+**3)** Create an instance and call init() in the `onCreate()` method of the MainActivity. Change the url to the root path of your services. The init()` method has different variations with different arguments.  
 > Kotlin: 
 ```kotlin
 override fun onCreate(savedInstanceState: Bundle?) {
@@ -47,7 +47,7 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-**4)** Call the method of `onSaveInstanceState(outState)` to prevent to request the web service again and again when your activity recreates 
+**4)** Call the `onSaveInstanceState(outState)` method to prevent to request the web service again and again when your activity recreates 
 > Kotlin: 
 ```kotlin
 override fun onSaveInstanceState(outState: Bundle?) {
@@ -64,7 +64,7 @@ protected void onSaveInstanceState(Bundle outState) {
 }
 ```
 
-**5)** Call the method of `callExitDialog()` when your app quits. It opens the `ACPDlgExit` dialog. The method of `callExitDialog()` has three variations with different arguments.  By the help of this arguments, you can customize the `Info button` on the upper right corner of `ACPDlgExit` dialog.
+**5)** Call the `callExitDialog()` method when your app quits. It opens the `ACPDlgExit` dialog. The `callExitDialog()` method has three variations with different arguments.  By the help of this arguments, you can customize the `Info button` on the upper right corner of `ACPDlgExit` dialog.
 > Kotlin:
 ```kotlin
 override fun onBackPressed() {
@@ -77,7 +77,7 @@ public void onBackPressed() {
     acpController.callExitDialog(activity);
 }
 ```
-**Note:** Your main activity has to implement `ACPDlgExit.ACPDlgExitListener` which has following methods (`onYes()`, `onNo()`, `onExitWithoutExitDlg()` , `onEventHappened(String eventStr)`) that are needed to be overridden, or it will through the `ClassCastExeption`. `"Your activity must implement ACPExitListener"` 
+**Note:** Your main activity has to implement `ACPDlgExit.ACPDlgExitListener` which has the following methods (`onYes()`, `onNo()`, `onExitWithoutExitDlg()` , `onEventHappened(String eventStr)`) that are needed to be overridden, or it will through the `ClassCastExeption`.
 > Kotlin:
 ```kotlin
 class MainActivity : AppCompatActivity(), ACPDlgExit.ACPDlgExitListener {
@@ -107,7 +107,7 @@ public class MainActivity extends AppCompatActivity implements ACPDlgExit.ACPDlg
 }
 ```
 
-**6)** To open `ACPDlgPrograms` call `callProgramsDialog()`. In library sample it has added to menu. `callProgramsDialog()` method has three variation with different arguments.  By the help oh this arguments you can customize `Info button` on the upper right corner of dilog. 
+**6)** To open the dialog of `ACPDlgPrograms`, call the `callProgramsDialog()` method. In the sample app it has added to menu. The `callProgramsDialog()` method has three variations with different arguments.  By the help of this arguments you can customize the `Info button` which is on the upper right corner of the dialog. 
 > Kotlin:
 ```kotlin
     ACPController.callProgramsDialog(activity)
@@ -117,7 +117,7 @@ public class MainActivity extends AppCompatActivity implements ACPDlgExit.ACPDlg
     acpController.callProgramsDialog(activity);
 ```
 
-**7)** To customize `AppCrossPromoter` dialog UI and overide colors set these values on your main projects `color.xml` file
+**7)** To customize the `AppCrossPromoter` dialog UI and overide colors set these values on your main projects `color.xml` file
 ```xml
 <color name="acp_window_background_color">#FFFFFFFF</color>
 <color name="acp_title_bar_color">#FF3F51B5</color>
