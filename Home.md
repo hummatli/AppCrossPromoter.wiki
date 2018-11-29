@@ -1,11 +1,11 @@
-Free, open source, third party Android library for cross-promote, advertisement of own apps through your other apps.
-By the help of this lib you can provide your apps list to users through your own other apps and let to install them. 
-`Library has built with Kotlin language on Android Studio IDE` 
+The free, open source, third party Android library to cross-promote advertise of your own apps through your other Andoroid apps.
+By the help of this lib you can provide the list of your apps to the users inside your other apps and let the to install. 
+`This library has been built with the Kotlin language in the Android Studio IDE` 
 
-`You can call with the same way in Kotlin and Java. Library contains samples both in Kotlin and Java`
+`You can use it with the similar way in the Kotlin and Java languages. The library contains some samples for both Kotlin and Java`
 
 
-You can find detailed service structure and installation manual here.
+You can find the detailed service structure and the installation manual here.
 * [Service structure](https://github.com/hummatli/AppCrossPromoter-AndroidLib/wiki/Service-structure)
 * [Library structure](https://github.com/hummatli/AppCrossPromoter-AndroidLib/wiki/Library-structure)
 * [Installation manual](https://github.com/hummatli/AppCrossPromoter-AndroidLib/wiki/Installation-manual )
