@@ -1,15 +1,15 @@
-To provide your apps list you have to implement service provider. Structure of the service is as below. Your root folder has to contain `imgs` folder and two files `program_version.json`, `program_list.json`.
+To provide your apps' list, you have to implement the service provider. The structure of the service is as below. Your root folder has to contain `imgs` folder and the two files - `program_version.json`, `program_list.json`.
 
-Now you can set `canonical` - imgs/avto_nishanlar2.png and `noncanonical` - https://highsoft.az/avto_nishanlar2.png link to image for example. 
+Now you can set the `canonical` (imgs/avto_nishanlar2.png) or `noncanonical`( https://highsoft.az/avto_nishanlar2.png) url path for the image.
 
 ``` 
 root->
-    imgs			- "contains logos for your porgram on the list"
-    program_version.json 	- "show the ads service version."
-    program_list.json 		- "contains program list"
+    imgs			- "contains the logos of your porgrams that on the list"
+    program_version.json 	- "shows the ads service version."
+    program_list.json 		- "contains a program list"
 ```
  
- `program_version.json ` service has to return json as below. 
+ The `program_version.json ` service has to return a json as below. 
 
 ```json
 {
@@ -17,7 +17,7 @@ root->
 }
 ```
 
- `program_list.json` service has to return json as below. There is two  application in this sample:
+ The `program_list.json` service has to return a json as below. There are two sample applications in this example:
   
 ```json
 {
@@ -42,7 +42,8 @@ root->
 }
 ```
 
-`release_date` and `update_date` can be missed. Data will read.  
-Library has testes with up to `1000 program items` in program list. It works normally.  
-You can provide `http://` and `https://` services. Library works both of them.  
-You can check you json validity with this [jsonlint.com](http://jsonlint.com/)
+The `release_date` and `update_date` data might be left.
+
+The library has been testesd with up to `1000 program items` in the program list. It works normally.  
+You can provide the `http://` and `https://` requests. The library works with both of them.  
+You can check your json correctness with this app - [jsonlint.com](http://jsonlint.com/)
