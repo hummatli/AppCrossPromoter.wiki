@@ -9,7 +9,7 @@ dependencies {
     //This the libary of app-cross-promoter 
     implementation 'com.mobapphome.library:app-cross-promoter:2.5.5'
 
-    //These libs have been used here so you need to include them acording to gradle 3.0 and upper
+    //These dependencies have been used in this lib so you need to include them acording to gradle 3.0 and upper
     implementation 'org.jsoup:jsoup:1.10.2'
     implementation 'com.google.code.gson:gson:2.8.2'
     implementation 'com.github.bumptech.glide:glide:3.7.0'
@@ -26,7 +26,7 @@ var acpController: ACPController? = null
 ```java
 ACPController acpController = null;
 ```
-**3)** Create instance and call init() in  `onCreate()` of MainActivity. Check url to point your services root path.  `init()` method has different variations with different arguments.  
+**3)** Create an instance and call init() in the method of `onCreate()` of the MainActivity. Change the url to the root path of your services. The method of init()` has different variations with different arguments.  
 > Kotlin: 
 ```kotlin
 override fun onCreate(savedInstanceState: Bundle?) {
@@ -47,7 +47,7 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-**4)** Call `onSaveInstanceState(outState)` to prevent request service again on recreating of activity 
+**4)** Call the method of `onSaveInstanceState(outState)` to prevent to request the web service again and again when your activity recreates 
 > Kotlin: 
 ```kotlin
 override fun onSaveInstanceState(outState: Bundle?) {
@@ -64,7 +64,7 @@ protected void onSaveInstanceState(Bundle outState) {
 }
 ```
 
-**5)** Call `callExitDialog()` when your app quits. It opens `ACPDlgExit` dilog. `callExitDialog()` method has three variation with different arguments.  By the help oh this arguments you can customize `Info button` on the upper right corner of dilog.
+**5)** Call the method of `callExitDialog()` when your app quits. It opens the `ACPDlgExit` dialog. The method of `callExitDialog()` has three variations with different arguments.  By the help of this arguments, you can customize the `Info button` on the upper right corner of `ACPDlgExit` dialog.
 > Kotlin:
 ```kotlin
 override fun onBackPressed() {
