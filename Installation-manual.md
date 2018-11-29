@@ -43,10 +43,10 @@ protected void onCreate(Bundle savedInstanceState) {
 **4)** Call `onSaveInstanceState(outState)` to prevent request service again on recreating of activity 
 > Kotlin: 
 ```kotlin
-override fun onSaveInstanceState(outState: Bundle) {
-    super.onSaveInstanceState(outState)
-    acpController!!.onSaveInstanceState(outState)
-}
+    override fun onSaveInstanceState(outState: Bundle?) {
+        super.onSaveInstanceState(outState)
+        acpController!!.onSaveInstanceState(outState!!)
+    }
 ```
 > Java: 
 ```java
