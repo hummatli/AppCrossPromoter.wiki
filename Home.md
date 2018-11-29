@@ -1,4 +1,4 @@
-The free, open source, third party Android library to cross-promote advertise of your own apps through your other Andoroid apps.
+The free, open source, third party Android library to cross-promote advertise of your own apps through your other Android apps.
 By the help of this lib you can provide the list of your apps to the users inside your other apps and let the to install. 
 `This library has been built with the Kotlin language in the Android Studio IDE` 
 
