@@ -1,3 +1,5 @@
+The lib has compiled with the gradle 4.6.
+
 **1)** To import the library(to downlaod) to your project, add the following lines to the project's `build.gradle` file. The last stable version is `2.5.5`
 
 ```gradle
