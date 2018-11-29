@@ -158,7 +158,7 @@ To help translators there prefixes on the name of strings
 <string name="acp_dlg_exit_btn_more_txt_1">Applications</string>
 <string name="acp_dlg_exit_btn_more_txt_2">Detailed</string>
 
-<string name="acp_info_popup_text">MAHAds library</string>
+<string name="acp_info_popup_text">AppCrossPromoter library</string>
 <string name="acp_play_service_not_found">Install Google Play Services to install application</string>
 ```
 **Note** You can even customize dialogs in your application. Copy `layout/acp_dialog_programs.xml`,  `layout/acp_dialog_exit.xml`files and put in your layot dir and customize  them as you want. But keep view ids as they are. They will overide older ones from library. 
