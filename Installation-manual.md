@@ -117,7 +117,7 @@ public class MainActivity extends AppCompatActivity implements ACPDlgExit.ACPDlg
     acpController.callProgramsDialog(activity);
 ```
 
-**7)** To customize the `AppCrossPromoter` dialog UI and overide colors set these values on your main projects `color.xml` file
+**7)** To customize the UI of the `AppCrossPromoter` dialog and override the colours, add these values too your main project's `color.xml` file.
 ```xml
 <color name="acp_window_background_color">#FFFFFFFF</color>
 <color name="acp_title_bar_color">#FF3F51B5</color>
@@ -138,12 +138,12 @@ public class MainActivity extends AppCompatActivity implements ACPDlgExit.ACPDlg
 <color name="acp_no_img_color">#333F51B5</color>			
 ```
 
-**8)** `Localization:`  Following languages is supporting by the lib - [Supported Languages](https://github.com/hummatli/AppCrossPromoter#localization).  To set localization to app use your own method or if it is static and don't change in program session you can just simply add 		`LocaleUpdater.updateLocale(this, "your_lang");` in the start of your app. For examlpe  `LocaleUpdater.updateLocale(this, "ru");`
+**8)** `Localization:` The following languages are supported by the library - [The supported languages](https://github.com/hummatli/AppCrossPromoter#localization).  To set localization to the app, use your own method or you can just simply add the `LocaleUpdater.updateLocale(this, "your_lang")` method to the start of your app. For instance, `LocaleUpdater.updateLocale(this, "ru")`
 
-**9)** To customize `AppCrossPromoter` UI texts and overide them add these lines to main projects `string.xml` and set them values.   
-To help translators there prefixes on the name of strings
-* < command verb (actions)> - These are commands verbs. Meaninaction on UI , dialogs
-* < adjective > - adjectives
+**9)** To customize the UI texts of `AppCrossPromoter` and override them, add these lines to the main project's `string.xml` and set them custom values.   
+To help translators there are some prefixes on the name of the string variables. For example, 
+* < command verb (actions)> - These are the command verbs which mean actions on the UI.
+* < adjective > - adjectives.
 
 ```xml
 <!-- * command verb--> <string name="cmnd_verb_acp_close">Close</string>
@@ -166,11 +166,11 @@ To help translators there prefixes on the name of strings
 <string name="acp_dlg_exit_btn_more_txt_2">Detailed</string>
 
 <string name="acp_info_popup_text">AppCrossPromoter library</string>
-<string name="acp_play_service_not_found">Install Google Play Services to install application</string>
+<string name="acp_play_service_not_found">Install the Google Play Services to install the application</string>
 ```
-**Note** You can even customize dialogs in your application. Copy `layout/acp_dialog_programs.xml`,  `layout/acp_dialog_exit.xml`files and put in your layot dir and customize  them as you want. But keep view ids as they are. They will overide older ones from library. 
+**Note** You can even customize the dialogs in your application. Copy `layout/acp_dialog_programs.xml`,  `layout/acp_dialog_exit.xml` files and put in your layot directory and customize them as you want, but keep view ids as they are. They will override older ones from the library. 
  
-**10)** As modul takes information from web servcie you need add `INTERNET` permission to main project.
+**10)** As the module takes information from the web service, you need to add `INTERNET` permission to the main project's `AndroidManafest.xml` file.
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
 ```
