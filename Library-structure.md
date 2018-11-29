@@ -1,8 +1,8 @@
-`You can call with the same way in Kotlin and Java. Library contains samples both in Kotlin and Java`
+`You can connect the lib to Kotlin and Java projects. The library contains some samples both in Kotlin and Java`
 
-Library has `init()` method. It initialize modul, downloads program list from service and cashes them.
+The SDK has `init()` method which initializes the module, downloads your program list from the service and caches them locally.
 
-Library contains from to Dialog component
-* `ACPDlgExit`- This dialog calls when app quits and offers user quit or stay in app. By the way it offers random two application from your list
-* `ACPDlgPrograms` - This dialog list your application from service and let you open nd install them
+This library contains following components:
+* `ACPDlgExit`- The dialog is appeared when the app quits and offers to the user whether to quit or stay in the app. This view shows the random two items from your list.
+* `ACPDlgPrograms` - The dialog lists your applications from the internet and allows to open and install them.
   
