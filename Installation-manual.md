@@ -1,4 +1,4 @@
-**1)** To import library(to downlaod) to you project add following lines to project's `build.gradle` file. The last stable version is `2.5.5`
+**1)** To import the library(to downlaod) to your project, add the following lines to the project's `build.gradle` file. The last stable version is `2.5.5`
 
 ```gradle
 repositories {
@@ -6,11 +6,18 @@ repositories {
 }
 
 dependencies {
-    compile 'com.mobapphome.library:app-cross-promoter:2.5.5'
+    //This the libary of app-cross-promoter 
+    implementation 'com.mobapphome.library:app-cross-promoter:2.5.5'
+
+    //These libs have been used here so you need to include them acording to gradle 3.0 and upper
+    implementation 'org.jsoup:jsoup:1.10.2'
+    implementation 'com.google.code.gson:gson:2.8.2'
+    implementation 'com.github.bumptech.glide:glide:3.7.0'
+    implementation 'com.android.support:recyclerview-v7:28.0.0'
 }
 ```
 
-**2)** Declare your global variable on the MainActivity  
+**2)** Declare your global variable on the MainActivity of your project
 > Kotlin:
 ```kotlin
 var acpController: ACPController? = null
