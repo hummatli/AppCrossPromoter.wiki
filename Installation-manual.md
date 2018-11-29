@@ -77,7 +77,7 @@ public void onBackPressed() {
     acpController.callExitDialog(activity);
 }
 ```
-**Note:** To implement `ACPDlgExit` Dialog's `onYes()`, `onNo()`, `onExitWithoutExitDlg()` , `onEventHappened(String eventStr)` your main activity has to implement `ACPExitListener`. Otherwise it will through `ClassCastExeption`. `"Your activity must implement ACPExitListener"` 
+**Note:** Your main activity has to implement `ACPDlgExit.ACPDlgExitListener` which has following methods (`onYes()`, `onNo()`, `onExitWithoutExitDlg()` , `onEventHappened(String eventStr)`) that are needed to be overridden, or it will through the `ClassCastExeption`. `"Your activity must implement ACPExitListener"` 
 > Kotlin:
 ```kotlin
 class MainActivity : AppCompatActivity(), ACPDlgExit.ACPDlgExitListener {
