@@ -8,7 +8,7 @@ repositories {
 }
 
 dependencies {
-    //This the libary of app-cross-promoter 
+    //The app-cross-promoter libary  
     implementation 'com.mobapphome.library:app-cross-promoter:2.5.5'
 
     //These dependencies have been used in this lib so you need to include them acording to gradle 3.0 and upper
