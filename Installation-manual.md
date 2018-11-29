@@ -74,13 +74,13 @@ public void onBackPressed() {
 > Kotlin:
 ```kotlin
 class MainActivity : AppCompatActivity(), ACPDlgExit.ACPDlgExitListener {
-    fun onYes() {}
+    override fun onYes() {}
 
-    fun onNo() {}
+    override fun onNo() {}
 
-    fun onExitWithoutExitDlg() {}
+    override fun onExitWithoutExitDlg() {}
 
-    fun onEventHappened(eventStr: String) {}
+    override fun onEventHappened(eventStr: String) {}
 }
 ```
 > Java:
